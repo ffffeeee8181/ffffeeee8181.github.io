@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="robots" content="index,follow">
+  <title>Probability Reference Notes: Dice Sums &amp; Turn-Based Board Mechanics</title>
+  <style>
+    body { font-family: system-ui, -apple-system, sans-serif; line-height: 1.65; max-width: 760px; margin: 2.5rem auto; padding: 0 1.25rem; color: #1f2937; background: #f9fafb; }
+    main { background: #ffffff; padding: 2rem; border-radius: 8px; border: 1px solid #e5e7eb; }
+    h1 { font-size: 1.75rem; color: #111827; margin-top: 0; }
+    h2 { font-size: 1.2rem; color: #1f2937; margin-top: 1.5rem; }
+    a { color: #2563eb; text-decoration: underline; }
+    .notice { margin-top: 1.75rem; padding: 0.85rem 1rem; background: #f3f4f6; border-left: 4px solid #4b5563; font-size: 0.92rem; }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>Educational Probability Reference for Classic Board &amp; Dice Games</h1>
+    <p>Discrete probability provides a clear mathematical framework for understanding turn-based board and dice games. In classic Indian race-board games using a standard fair six-sided die, each roll is an independent event with a uniform 1/6 probability per face. Rolling three consecutive sixes requires multiplying three independent 1/6 outcomes, yielding (1/6)^3 = 1/216 (approximately 0.463%). Because many traditional rules forfeit a turn on a triple-six chain, understanding this low-frequency event alongside fixed safe-square spacing helps players analyze movement risk across the 52-square main track.</p>
+    <h2>Safe-Square Spacing &amp; Movement Intervals</h2>
+    <p>Standard boards distribute eight protected star or starting squares at regular intervals—alternating gaps of five and eight spaces—so tokens spend predictable turn windows exposed between safe zones. For a detailed combinatorial breakdown of track geometry and consecutive-six penalties, see the <a href="https://diyagames.com/ludo-three-sixes-safe-squares/">Ludo Three-Sixes (1/216) &amp; Safe-Square Spacing Guide</a>.</p>
+    <h2>Two-Dice 36-Outcome Sum Distributions</h2>
+    <p>When rolling two fair six-sided dice simultaneously, the sample space contains 6 × 6 = 36 equally likely ordered pairs ranging in sum from 2 to 12. Partitioning these 36 outcomes around the central sum of 7 produces an exact symmetric distribution: sums below 7 (2 through 6) account for 15/36 = 41.67%, the sum of 7 itself accounts for 6/36 = 16.67%, and sums above 7 (8 through 12) account for 15/36 = 41.67%. For complete frequency tables and outcome matrices, consult <a href="https://diyagames.com/7-up-down/">Two-Dice 36-Outcome Probability &amp; 7 Up Down Math</a>.</p>
+    <p class="notice">18+ Educational Mathematics Reference Only: Standard dice &amp; turn probabilities without wagering advice.</p>
+  </main>
+</body>
+</html>
