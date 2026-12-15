@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="robots" content="index,follow">
+  <title>Wheel &amp; Dice Combinatorics Reference | Independent Math Notes</title>
+  <style>
+    body { font-family: system-ui, -apple-system, sans-serif; line-height: 1.65; max-width: 760px; margin: 2.5rem auto; padding: 0 1.25rem; color: #1f2937; }
+    h1, h2 { color: #111827; }
+    table { border-collapse: collapse; width: 100%; margin: 1.25rem 0; }
+    th, td { border: 1px solid #d1d5db; padding: 0.6rem 0.75rem; text-align: left; }
+    th { background: #f3f4f6; }
+    .notice { background: #f9fafb; border-left: 4px solid #4b5563; padding: 0.85rem 1rem; margin-top: 1.5rem; font-size: 0.95rem; }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>Wheel &amp; Dice Combinatorics Reference</h1>
+    <p>Discrete probability models provide a clear way to compare finite sample spaces across classic wheel mechanisms and multi-outcome generators. Even when two formats share a visual theme or fast round cadence, their underlying combinatorics dictate long-run expected values and short-term variance.</p>
+
+    <h2>Comparing Finite Wheel Partitions and Multiplier Distributions</h2>
+    <p>Consider a standard single-zero wheel versus a double-zero wheel. A single-zero wheel partitions outcomes into 37 equally likely pockets (numbers 1 through 36 plus 0). A straight-up selection covers 1/37 of the sample space (approximately 2.7027%), whereas a double-zero wheel divides outcomes across 38 pockets (approximately 2.6316% per pocket). Because standard payout ratios remain fixed at 35:1, adding the extra zero pocket shifts the theoretical house margin from 2.70% to 5.26%. You can inspect complete pocket breakdowns in this <a href="https://diyagames.com/roulette/">Roulette wheel probability reference</a>.</p>
+
+    <p>By contrast, two-dice combinatorics map 6 &times; 6 = 36 ordered pairs into an uneven triangular distribution over sums 2 through 12, where a sum of 7 occurs in 6 of 36 outcomes (16.67%) while sums 2 and 12 occur once each (2.78%). Meanwhile, continuous-curve multiplier formats operate on independent random number generator draws per round rather than fixed physical pockets or dice faces. Readers examining how round-by-round independence works in arcade-style formats can review the <a href="https://diyagames.com/cricket-x/">Cricket X Games Hall guide</a> for structural mechanics.</p>
+
+    <table>
+      <thead>
+        <tr>
+          <th>Model</th>
+          <th>Sample Space</th>
+          <th>Uniformity</th>
+          <th>Key Mathematical Feature</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>Single-Zero Wheel</td>
+          <td>37 pockets</td>
+          <td>Uniform (1/37)</td>
+          <td>2.70% structural margin on standard bets</td>
+        </tr>
+        <tr>
+          <td>Double-Zero Wheel</td>
+          <td>38 pockets</td>
+          <td>Uniform (1/38)</td>
+          <td>5.26% structural margin on standard bets</td>
+        </tr>
+        <tr>
+          <td>Two Six-Sided Dice</td>
+          <td>36 ordered pairs</td>
+          <td>Non-uniform sums</td>
+          <td>Peak frequency at sum 7 (6/36)</td>
+        </tr>
+      </tbody>
+    </table>
+
+    <div class="notice">
+      <strong>18+ Educational Reference:</strong> This page is strictly an independent mathematical and combinatorics reference for adults (18+). It provides zero wagering advice, zero outcome predictions, and zero promotional downloads.
+    </div>
+  </main>
+</body>
+</html>
