@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Why A-2-3 and Q-K-A Count in 13-Card Indian Rummy While K-A-2 Fails</title>
+  <meta name="description" content="Worked rules breakdown of Ace-low (A-2-3) and Ace-high (Q-K-A) pure sequences in 13-card Indian Rummy, why wrap-around K-A-2 fails, and wild joker limits.">
+  <style>
+    body{font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;max-width:760px;margin:40px auto;padding:0 20px;line-height:1.68;color:#1b2a26;background:#fbfaf6}
+    h1,h2{color:#0f3a30;line-height:1.25}
+    table{width:100%;border-collapse:collapse;margin:18px 0;font-size:15px}
+    th,td{border:1px solid #d7d0be;padding:10px 12px;text-align:left}
+    th{background:#f1ead8}
+    a{color:#0a5c47;font-weight:600}
+    .note{border-left:4px solid #c2994d;background:#f4eedf;padding:12px 16px;margin:18px 0}
+  </style>
+</head>
+<body>
+  <p><small>18+ Rules Reference &middot; Updated 2026-12-21</small></p>
+  <h1>Why A-2-3 and Q-K-A Count in 13-Card Indian Rummy While K-A-2 Fails</h1>
+  <p>Every valid declaration in 13-card Indian Rummy requires at least two sequences, and one of those sequences must be a pure sequence built without any printed joker or wild joker standing in for a missing rank. Players frequently ask why an Ace connects cleanly at both ends of a suit yet breaks when wrapped around King-Ace-2.</p>
+
+  <h2>Where the Ace Sits in Rummy Sequences</h2>
+  <p>In standard 13-card Indian Rummy, an Ace acts either below <code>2</code> (Ace-low) or above <code>K</code> (Ace-high). It never connects <code>K</code> back around to <code>2</code> in the middle of one group. Full meld definitions, joker point deductions, and declaration checks are documented in the <a href="https://diyagames.com/rummy-guide/">13-card Indian Rummy pure sequence rules</a> reference on DiyaGames.</p>
+
+  <table>
+    <thead>
+      <tr>
+        <th>Example Cards</th>
+        <th>Same Suit?</th>
+        <th>Valid Pure Sequence?</th>
+        <th>Why It Passes or Fails</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><code>A&#9824;-2&#9824;-3&#9824;</code></td>
+        <td>Yes</td>
+        <td><strong>Valid (Ace low)</strong></td>
+        <td>Consecutive bottom ranks starting at Ace = 1.</td>
+      </tr>
+      <tr>
+        <td><code>Q&#9829;-K&#9829;-A&#9829;</code></td>
+        <td>Yes</td>
+        <td><strong>Valid (Ace high)</strong></td>
+        <td>Consecutive top ranks ending cleanly on Ace.</td>
+      </tr>
+      <tr>
+        <td><code>K&#9830;-A&#9830;-2&#9830;</code></td>
+        <td>Yes</td>
+        <td><strong>Invalid</strong></td>
+        <td>Wrap-around sequences crossing from King through Ace to 2 are disallowed.</td>
+      </tr>
+      <tr>
+        <td><code>5&#9827;-6&#9827;-Wild</code></td>
+        <td>Substituted</td>
+        <td><strong>Impure Sequence Only</strong></td>
+        <td>Valid as a second sequence, never counts as your required pure sequence.</td>
+      </tr>
+    </tbody>
+  </table>
+
+  <h2>Three Checks Before You Declare</h2>
+  <ul>
+    <li><strong>Verify your pure sequence first:</strong> Confirm three or more consecutive cards share one exact suit without any cut joker substitute.</li>
+    <li><strong>Confirm a second sequence exists:</strong> Sets (such as <code>K&#9824;-K&#9829;-K&#9830;</code>) cannot replace your second required sequence.</li>
+    <li><strong>Re-read wild vs printed joker exclusions:</strong> A wild joker matching your pure sequence naturally without changing suit can sit at its natural rank in an emergency, though keeping natural cards clear removes ambiguity.</li>
+  </ul>
+
+  <div class="note">
+    Educational rules overview (18+). Practice hand reading alongside the complete <a href="https://diyagames.com/rummy-guide/">DiyaGames 13-Card Rummy Guide</a> before entering live tables.
+  </div>
+</body>
+</html>
