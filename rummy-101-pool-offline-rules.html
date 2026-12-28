@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>First Drop vs Middle Drop Math in 101 Pool and Offline 13-Card Rummy</title>
+  <meta name="description" content="Educational reference on First Drop, Middle Drop, 78-point survival math, and 1-deck vs 2-deck offline setup in 101 Pool 13-card Indian Rummy.">
+  <style>
+    body { font-family: system-ui, -apple-system, sans-serif; line-height: 1.65; max-width: 760px; margin: 2rem auto; padding: 0 1rem; color: #1f2937; }
+    h1, h2 { color: #111827; line-height: 1.3; }
+    table { border-collapse: collapse; width: 100%; margin: 1rem 0; }
+    th, td { border: 1px solid #d1d5db; padding: 0.55rem 0.75rem; text-align: left; }
+    th { background: #f3f4f6; }
+    .note { background: #f9fafb; border-left: 4px solid #374151; padding: 0.75rem 1rem; margin: 1rem 0; }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>First Drop vs Middle Drop Math in 101 Pool and Offline 13-Card Rummy</h1>
+    <p>In 101 Pool 13-card Indian Rummy, each player aims to stay below 101 cumulative penalty points across deals. Once a player reaches or crosses 101 points, that seat exits the table. Smart drop timing controls point accumulation when an initial hand lacks sequence structure.</p>
+
+    <h2>1-Deck vs 2-Deck Offline Deal Setup</h2>
+    <p>Before dealing 13 cards to each seat, offline tables match deck count to player count. A two-player game uses one standard 52-card deck plus one or two printed jokers. Tables with three to six players combine two 52-card decks with printed jokers so the closed stock pile stays deep enough for multiple draw turns. After dealing, players cut one random card from the remaining stock to set the Cut Wild Joker rank for that deal.</p>
+
+    <h2>Worked 78-Point Survival Drop Math</h2>
+    <p>Suppose a player enters a deal carrying 78 cumulative points, leaving a 22-point margin before hitting 101. Compare the three possible penalty outcomes on a weak hand:</p>
+    <table>
+      <thead>
+        <tr>
+          <th>Action</th>
+          <th>Penalty</th>
+          <th>New Total</th>
+          <th>Status in 101 Pool</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>First Drop (before drawing)</td>
+          <td>20 points</td>
+          <td>98 points</td>
+          <td>Survives with a 3-point buffer</td>
+        </tr>
+        <tr>
+          <td>Middle Drop (after drawing)</td>
+          <td>40 points</td>
+          <td>118 points</td>
+          <td>Eliminated (exceeds 100 points)</td>
+        </tr>
+        <tr>
+          <td>Full Unmelded Loss</td>
+          <td>80 points (cap)</td>
+          <td>158 points</td>
+          <td>Eliminated (exceeds 100 points)</td>
+        </tr>
+      </tbody>
+    </table>
+    <p>Because the maximum hand penalty caps at 80 points, playing on from 78 points without a clean pure sequence risks immediate elimination. Taking the 20-point First Drop keeps the score at 98, preserving one extra deal. For complete meld rankings and table rules, review our <a href="https://diyagames.com/rummy-guide/">13-card Indian Rummy and 101 Pool rules</a> reference.</p>
+
+    <div class="note">
+      <strong>Educational Notice (18+):</strong> This page documents card game scoring rules and basic arithmetic for adult recreational study only.
+    </div>
+  </main>
+</body>
+</html>
